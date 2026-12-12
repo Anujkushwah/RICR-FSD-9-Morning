@@ -1,0 +1,54 @@
+button:hover {
+    background-color: blue;
+}
+
+
+/* example
+selector:pseudo-class {
+    property: value;
+} */
+
+button:hover {
+    background-color: blue;
+    color: white;
+}
+
+
+a {
+    color: black;
+}
+
+a:hover {
+    color: blue;
+}
+
+
+input:focus {
+    border: 2px solid blue;
+}
+
+
+button:active {
+    background-color: darkblue;
+    color: white;
+}
+
+a:active {
+    color: red;
+}
+
+
+
+
+button:hover {
+    background-color: lightblue;
+}
+
+button:focus {
+    outline: 2px solid blue;
+}
+
+button:active {
+    background-color: darkblue;
+    color: white;
+}
