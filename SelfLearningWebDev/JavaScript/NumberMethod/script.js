@@ -58,8 +58,6 @@ console.log(value5.toExponential(2));
 console.log(value5.toExponential(4));
 
 
-
-
 // Number.isInteger()
 console.log(Number.isInteger(10));
 console.log(Number.isInteger(10.5));
@@ -88,11 +86,19 @@ console.log(Number.isSafeInteger(Number.MAX_SAFE_INTEGER));
 console.log(Number.isSafeInteger(Number.MAX_SAFE_INTEGER + 1));
 
 
+// Parsing strings into numbers
+// Number.parseInt() Method
+console.log(Number.parseInt("25"));
+console.log(Number.parseInt("45.89"));
+console.log(Number.parseInt("120px"));
+console.log(Number.parseInt("hello"));
 
-// 
 
-
-
+// Number.parseFloat() Method
+console.log(Number.parseFloat("45.89"));
+console.log(Number.parseFloat("120.50px"));
+console.log(Number.parseFloat("8"));
+console.log(Number.parseFloat("hello"));
 
 
 
