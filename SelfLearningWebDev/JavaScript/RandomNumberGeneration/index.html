@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Generator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar bg-secondary"></nav>
+        <h3>RNG</h3>
+        <h6>Random Number Generator</h6>
+    </header>
+
+    <main class="container border rounded-3 p-3 mt-5">
+        <div class="container">
+            <div class="d-grid gap-0 mt-3">
+                Generate a random decimal
+                <label for="min">Minimum (inclusive)</label>
+                <input id="min" type="text" class=" border rounded-5 shadow p-1 mt-5">
+
+                <label for="max">Maximum (exclusive)</label>
+                <input id="max" type="text" class="input border rounded-5 shadow p-1 mt-5">
+            </div>
+            <br>
+            <div class="d-grid gap-2 mt-2">
+                <button type="button" class="btn btn-dark rounded-3">Generate</button>
+            </div>
+        </div>
+
+        <div id="result">
+
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
